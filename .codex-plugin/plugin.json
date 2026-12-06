@@ -1,0 +1,25 @@
+{
+  "name": "eurostat-mcp-server",
+  "version": "0.11.5",
+  "description": "Search and query the Eurostat catalogue — EU economy, demography, trade, health, and NUTS regional data via MCP. STDIO or Streamable HTTP.",
+  "author": {
+    "name": "cyanheads",
+    "email": "casey@caseyjhand.com",
+    "url": "https://github.com/cyanheads/eurostat-mcp-server#readme"
+  },
+  "homepage": "https://github.com/cyanheads/eurostat-mcp-server#readme",
+  "repository": "https://github.com/cyanheads/eurostat-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "typescript", "bun", "eurostat", "eu", "statistics", "open-data"],
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "eurostat-mcp-server",
+    "shortDescription": "Search and query the Eurostat catalogue — EU economy, demography, trade, health, and NUTS regional data via MCP.",
+    "longDescription": "Eurostat MCP server providing access to the EU's statistical catalogue covering economy, demography, trade, health, environment, and NUTS regional data. Supports dataset discovery, dimension browsing, filtered data queries, and whole-dataset bulk downloads over the SDMX 2.1 TSV endpoint, with optional SQL analytics over staged results.",
+    "developerName": "cyanheads",
+    "category": "data",
+    "capabilities": ["Read"],
+    "websiteURL": "https://github.com/cyanheads/eurostat-mcp-server#readme",
+    "defaultPrompt": []
+  }
+}

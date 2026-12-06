@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "eurostat-mcp-server",
+  "version": "0.11.5",
+  "description": "Search and query the Eurostat catalogue — EU economy, demography, trade, health, and NUTS regional data via MCP. STDIO or Streamable HTTP.",
+  "author": {
+    "name": "cyanheads",
+    "email": "casey@caseyjhand.com",
+    "url": "https://github.com/cyanheads/eurostat-mcp-server#readme"
+  },
+  "homepage": "https://github.com/cyanheads/eurostat-mcp-server#readme",
+  "repository": "https://github.com/cyanheads/eurostat-mcp-server",
+  "license": "Apache-2.0",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "typescript",
+    "bun",
+    "eurostat",
+    "eu",
+    "statistics",
+    "open-data"
+  ],
+  "userConfig": {
+    "clamp_limits": {
+      "type": "boolean",
+      "title": "Clamp read limits",
+      "description": "Clamp positive integer preview/search/dimension limits to 500/100/1000 with a notice. Disable to reject over-cap inputs.",
+      "default": true,
+      "required": false
+    }
+  },
+  "mcpServers": {
+    "eurostat-mcp-server": {
+      "command": "npx",
+      "args": ["-y", "@cyanheads/eurostat-mcp-server"],
+      "env": {
+        "MCP_TRANSPORT_TYPE": "stdio",
+        "EUROSTAT_CLAMP_LIMITS": "${user_config.clamp_limits}"
+      }
+    }
+  }
+}
